@@ -1,13 +1,13 @@
 MFAG3-AVISO-1
-n=29970148
-r=109
-v=MFA 1.4
-t=1691584
-f=MFA_1.4_29970148.mfa
-h=6088448b6c890039536deccb2f928dd5d488ed3602dc8ea6e328d7fa462040e4
-i=486232e66c2fd09a1bd1af1b020eabe9
-m=Ao conectar no Wi-Fi do MFA, a pagina abre sozinha pedindo a senha. A versao agora aparece so com o numero.
+n=29970155
+r=110
+v=MFA 1.5
+t=1692080
+f=MFA_1.5_29970155.mfa
+h=e0cf8d675df53136da45efed7ec7523d1d0d4dc618e2782ac60eb19c2334937b
+i=687d12634854de1dc6abfc62388f61cd
+m=Wi-Fi da casa: rede guardada conecta com um toque; rede nova so pede a senha e fica guardada sozinha.
 c=aksudop@gmail.com
 s1=https://raw.githubusercontent.com/MayckHs/mfa-atualizacoes/main/
 s2=
-a=TZ7QFX4634KQLNOZROEBTPQX7JPSIEXVNXVJPOVASPJIC3WJANQADHSCEDELON7OOPHDNB7S4BJGILNRBEPZAYYIR4ASK4HLGGUYJ2Y
+a=UAERW6QJCOYG4ZT37RBUXCA6D2FBMNIU6BK5EGJA3A6T7DEG24NF5FOC4H2XLNWOOVHX2H77RUNSCN7FY6U7Q3K4FPGBFRTMCP32AOI
