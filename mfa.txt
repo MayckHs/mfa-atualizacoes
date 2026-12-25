@@ -1,13 +1,13 @@
 MFAG3-AVISO-1
-n=29970655
-r=116
-v=MFA 2.0
-t=1761712
-f=MFA_2.0_29970655.mfa
-h=3e80feea0436051c4f7ba45f8e3060b91df845267d7c6beba61e7ce412b60716
-i=f83c8541c92615ebd82dc3313e2e9a19
-m=Adicionadas novas carinhas ao GHOST (agora 123); Melhorado o desenho: cores do MFA e falas; Incluidas reacoes a freada, curva, balanco e arrancada; Melhorado o Teste Ghost
+n=29970693
+r=117
+v=MFA 2.1
+t=1767952
+f=MFA_2.1_29970693.mfa
+h=59c7ee8824ced8efbf9ff7421b5d5654d2680fec89ca61bb963b7a8c0536018e
+i=a04d67c80cc16891f1c59d41c2b14c92
+m=Adicionada a opcao GHOST em preto e branco; Melhorada a fluidez das animacoes; Rosto ate a borda da tela; Melhorada a reacao a freada e arrancada; Adicionadas novas falas
 c=aksudop@gmail.com
 s1=https://raw.githubusercontent.com/MayckHs/mfa-atualizacoes/main/
 s2=
-a=73WIN7NDPNHTVFGWSJI4EVQN6R74OT47UURZ5PG6TR6EVCN2NA2WRD642XMWDBKLUZSM7MORF2EM23B6SQKUPK6QCNYNZ4VHZVZJM5Y
+a=H5ULDK5N5FN2II2ROU62D73PNHEW7N4PRKMHATSI3W2VWVLVBIFFHA3ZR7I2BT7ICKTV2V2UNY62ZYHVVQWFFSMZYEBQ3WWO2DLGBXY

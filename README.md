@@ -4,6 +4,16 @@ Computador de bordo para VW Gol G3. Aqui ficam as versões publicadas e o que mu
 
 **Como atualizar:** com o carro parado e a meia ignição ligada, conecte o MFA em um Wi-Fi com internet, abra `192.168.9.1/internet`, toque em **Procurar atualização** e confirme no MFA. Não desligue a ignição até ele reiniciar.
 
+## MFA 2.1
+
+- **Incluída uma nova opção no Relógio mesa:** GHOST, com o rosto branco no fundo preto e as cores originais dos desenhos. GHOST PAINEL segue a cor do painel.
+- **Melhorado o sistema de cores do GHOST PAINEL:** os detalhes usam uma cor que contrasta com a do painel.
+- **Melhorada a fluidez das animações:** os desenhos mais pesados foram refeitos e a atualização da tela ficou mais rápida.
+- **Ajustado o ritmo das carinhas:** cada uma fica mais tempo na tela, e as que contam uma história aparecem uma vez só.
+- **Ampliada a área do desenho:** o rosto agora chega até as bordas da tela.
+- **Melhorada a reação à freada e à arrancada:** o rosto se aproxima ao frear e se afasta ao acelerar, com mais sensibilidade.
+- **Adicionadas novas falas:** cada carinha que fala tem várias frases, sem repetir em seguida.
+
 ## MFA 2.0
 
 - **Adicionadas novas carinhas ao GHOST:** agora são 123, com mais detalhes, animações e falas.
