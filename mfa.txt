@@ -1,13 +1,13 @@
 MFAG3-AVISO-1
-n=29970137
-r=108
-v=MFA 1.3
-t=1688480
-f=MFA_1.3_29970137.mfa
-h=709de861fbf3027cfc5a091e186ba90b78c2e36623453a1995324a07abd71d2c
-i=4949cb4b21af333cb8a89a61f7ee4da8
-m=A pagina agora segue a cor escolhida no MFA. Perguntas na tela: chave no 1 = SIM, no 2 = NAO, e segurar o ZERO por 2 segundos para confirmar.
+n=29970148
+r=109
+v=MFA 1.4
+t=1691584
+f=MFA_1.4_29970148.mfa
+h=6088448b6c890039536deccb2f928dd5d488ed3602dc8ea6e328d7fa462040e4
+i=486232e66c2fd09a1bd1af1b020eabe9
+m=Ao conectar no Wi-Fi do MFA, a pagina abre sozinha pedindo a senha. A versao agora aparece so com o numero.
 c=aksudop@gmail.com
 s1=https://raw.githubusercontent.com/MayckHs/mfa-atualizacoes/main/
 s2=
-a=5HWJNZKLJPZRNADVTOASNXMB4WEMPE7R7ODC2XDH4MLUDBIP2X7TZRBYGRRSKNFBB5N53S4C5IGKTBRW5TZE5P3VWZKS3O4YUO7XPWQ
+a=TZ7QFX4634KQLNOZROEBTPQX7JPSIEXVNXVJPOVASPJIC3WJANQADHSCEDELON7OOPHDNB7S4BJGILNRBEPZAYYIR4ASK4HLGGUYJ2Y
