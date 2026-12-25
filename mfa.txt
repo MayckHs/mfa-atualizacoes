@@ -1,13 +1,13 @@
 MFAG3-AVISO-1
-n=29970701
-r=118
-v=MFA 2.2
-t=1767968
-f=MFA_2.2_29970701.mfa
-h=2d67a9b37c42e0845d40b08af25e9b35e166a89be97710cedf024453ce328d82
-i=220d9df73f143a191be0de0675146b06
-m=Corrigido um defeito em que os icones do teste de partida apareciam na tela de atualizacao
+n=29970719
+r=119
+v=MFA 2.3
+t=1761264
+f=MFA_2.3_29970719.mfa
+h=895813339ed63b9ca703ca2edf23578dfed1acb743d895d23f8d2d7d7179b0ab
+i=25274adc460887c615b453f05e2eb529
+m=Ajustado o ritmo das carinhas: mais calmo;Melhorado o Teste Ghost: mostra todas, com numero;Tontura e rotacao so sacudindo;Retiradas 9 carinhas;Corrigido o fundo da hora no GHOST
 c=aksudop@gmail.com
 s1=https://raw.githubusercontent.com/MayckHs/mfa-atualizacoes/main/
 s2=
-a=EKPMJF4HK5EFR5RMGRODQQAK2D4WI6TEN5OU5J7N7DP3KRKCTFX524IWEQZWRFEXXBJL4R32BRQ7ZX454DUD4IHYO554GK7ZTISKLWI
+a=2J3MOXE7PQBTBRWFXCVDMW24Q5SF5M3UUHGTOXLAPJZTK6TLHSRPQEIBP4JHOMIH7436JEKA4L6J7EQMPU223TJH22OEOQIJEHXEAAQ

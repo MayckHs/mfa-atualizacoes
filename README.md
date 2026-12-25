@@ -4,6 +4,14 @@ Computador de bordo para VW Gol G3. Aqui ficam as versões publicadas e o que mu
 
 **Como atualizar:** com o carro parado e a meia ignição ligada, conecte o MFA em um Wi-Fi com internet, abra `192.168.9.1/internet`, toque em **Procurar atualização** e confirme no MFA. Não desligue a ignição até ele reiniciar.
 
+## MFA 2.3
+
+- **Ajustado o ritmo das carinhas:** movimentos mais calmos e mais tempo na tela, cerca de 10 segundos para cada uma.
+- **Melhorado o Teste Ghost:** depois das reações, passa por todas as carinhas, uma por uma, com o número de cada uma no canto da tela. Um toque no ZERO avança para a próxima.
+- **Ajustado o sistema de reações:** a tontura e a rotação aparecem só com o carro sacudindo forte ou em rua esburacada.
+- **Retiradas 9 carinhas:** endoidado, motor, corta giro, metido, topete, ghost, gigante, guerreiro e pichação.
+- **Corrigido um defeito** em que a hora e a data ficavam com um fundo de outra cor no GHOST de fundo preto.
+
 ## MFA 2.2
 
 - **Corrigido um defeito** em que os ícones do teste de partida (temperatura, arrefecimento e combustível) apareciam no canto da tela durante a atualização.
