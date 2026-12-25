@@ -1,13 +1,13 @@
 MFAG3-AVISO-1
-n=29969248
-r=105
-v=MFA 1.0
-t=1681792
-f=MFA_1.0_29969248.mfa
-h=6893344527f7e0d5c0f5c0f231b4352d611ff1064763879dffe09d7381ef5ee7
-i=95555cce338c12f5a18371da2eeafec5
-m=Programa revisado e limpo. Grava menos na memoria da placa. Calibracao e troca de site so com o carro parado.
+n=29970108
+r=106
+v=MFA 1.1
+t=1687696
+f=MFA_1.1_29970108.mfa
+h=19f9b1efae72efa9b14ebd7adabd3d8c2fbb1babd8b9ef291fd15cc28eb8eaad
+i=c5cf0cd949f3502536c83d3dc473b0df
+m=A pagina agora pede a senha da tela logo ao abrir. Atualizar, restaurar o backup e copiar o programa pedem um sim no botao do MFA.
 c=aksudop@gmail.com
 s1=https://raw.githubusercontent.com/MayckHs/mfa-atualizacoes/main/
 s2=
-a=SVAYONXK5CUKZ3BUQCNGLXDYP6STST35WVICTFX2UB6RCSY43DUYJBBO7TR3MYIBHSGAKFUKPOI5H6TCTGVCWGFRVDEVWSKXB6ZVLKQ
+a=AQRF5TZ35I3D4P5BY3CG3SVSU4H4WO3RFFPISGF6RWAPOJKSOJVHJQUABH36NDUXB67DNDKJITOMJNTPMV4BSS3JLM2WAF3PJKQC53Y
