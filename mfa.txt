@@ -1,13 +1,13 @@
 MFAG3-AVISO-1
-n=29970693
-r=117
-v=MFA 2.1
-t=1767952
-f=MFA_2.1_29970693.mfa
-h=59c7ee8824ced8efbf9ff7421b5d5654d2680fec89ca61bb963b7a8c0536018e
-i=a04d67c80cc16891f1c59d41c2b14c92
-m=Adicionada a opcao GHOST em preto e branco; Melhorada a fluidez das animacoes; Rosto ate a borda da tela; Melhorada a reacao a freada e arrancada; Adicionadas novas falas
+n=29970701
+r=118
+v=MFA 2.2
+t=1767968
+f=MFA_2.2_29970701.mfa
+h=2d67a9b37c42e0845d40b08af25e9b35e166a89be97710cedf024453ce328d82
+i=220d9df73f143a191be0de0675146b06
+m=Corrigido um defeito em que os icones do teste de partida apareciam na tela de atualizacao
 c=aksudop@gmail.com
 s1=https://raw.githubusercontent.com/MayckHs/mfa-atualizacoes/main/
 s2=
-a=H5ULDK5N5FN2II2ROU62D73PNHEW7N4PRKMHATSI3W2VWVLVBIFFHA3ZR7I2BT7ICKTV2V2UNY62ZYHVVQWFFSMZYEBQ3WWO2DLGBXY
+a=EKPMJF4HK5EFR5RMGRODQQAK2D4WI6TEN5OU5J7N7DP3KRKCTFX524IWEQZWRFEXXBJL4R32BRQ7ZX454DUD4IHYO554GK7ZTISKLWI

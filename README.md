@@ -4,6 +4,10 @@ Computador de bordo para VW Gol G3. Aqui ficam as versões publicadas e o que mu
 
 **Como atualizar:** com o carro parado e a meia ignição ligada, conecte o MFA em um Wi-Fi com internet, abra `192.168.9.1/internet`, toque em **Procurar atualização** e confirme no MFA. Não desligue a ignição até ele reiniciar.
 
+## MFA 2.2
+
+- **Corrigido um defeito** em que os ícones do teste de partida (temperatura, arrefecimento e combustível) apareciam no canto da tela durante a atualização.
+
 ## MFA 2.1
 
 - **Incluída uma nova opção no Relógio mesa:** GHOST, com o rosto branco no fundo preto e as cores originais dos desenhos. GHOST PAINEL segue a cor do painel.
