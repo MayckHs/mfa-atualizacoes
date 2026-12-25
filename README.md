@@ -1,1 +1,61 @@
-# mfa-atualizacoes
+# MFA – Atualizações
+
+Computador de bordo para VW Gol G3. Aqui ficam as versões publicadas e o que mudou em cada uma.
+
+**Como atualizar:** com o carro parado e a meia ignição ligada, conecte o MFA em um Wi-Fi com internet, abra `192.168.9.1/internet`, toque em **Procurar atualização** e confirme no MFA. Não desligue a ignição até ele reiniciar.
+
+## MFA 1.10
+
+- **Melhorado o sistema de segurança do acesso:** a senha passou a valer por conexão. Ao sair do Wi-Fi do MFA e voltar, a tela de entrada abre novamente.
+- **Corrigido um defeito** em que a tela de entrada não reaparecia quando o celular reconectava.
+- **Ajustado o sistema de confirmação:** com a chave de seta detectada, o SET confirma a resposta (1 = SIM, 2 = NÃO). Sem ela, continua sendo o ZERO por 2 segundos.
+- **Ajustados os avisos** exibidos durante a atualização: "não desligue a ignição".
+- **Incluída a lista do que mudou** na página de atualização pela internet.
+- **Corrigido o tempo de espera** da busca automática por versão nova.
+
+## MFA 1.9
+
+- **Melhorada a detecção da chave de seta:** depois de detectada, ela permanece gravada ao desligar o carro. Para esquecer, use Reiniciar ou Restaurar padrão.
+- **Incluído o relógio de mesa** na sequência de telas, no 1 e no 2, quando a chave de seta não está detectada.
+- **Corrigido um defeito** em que as contagens de Reiniciar, Formatar cartão e Restaurar padrão eram canceladas ao desligar a chave de configuração. Agora só o SET cancela.
+
+## MFA 1.8
+
+- **Incluído o compartilhamento da internet da casa** com o celular conectado ao MFA.
+- **Melhorada a orientação na tela:** com o Wi-Fi ligado, a faixa inferior mostra a rede e o endereço da página.
+- **Ajustada a tela de entrada:** a página entra sozinha ao completar os 4 números, e a senha fica visível até o celular entrar ou sair da rede.
+- **Removido o indicador de bateria** da faixa inferior.
+
+## MFA 1.7
+
+- **Incluída a detecção automática da chave de seta:** sem ela, o sistema funciona somente com a chave do limpador.
+
+## MFA 1.6
+
+- **Incluído o aviso "Wi-Fi habilitado"** ao ligar o Wi-Fi pelo seletor 1/2.
+
+## MFA 1.5
+
+- **Melhorada a conexão com o Wi-Fi da casa:** rede já guardada conecta com um toque; rede nova pede a senha uma vez e fica guardada.
+
+## MFA 1.4
+
+- **Incluída a abertura automática da página** ao conectar no Wi-Fi do MFA.
+- **Ajustada a identificação da versão**, que passou a mostrar somente o número.
+
+## MFA 1.3
+
+- **Incluída a cor do MFA na página:** ela acompanha a cor escolhida no menu.
+- **Ajustado o sistema de confirmação:** 1 = SIM, 2 = NÃO, e o ZERO por 2 segundos confirma a escolha.
+
+## MFA 1.1
+
+- **Melhorado o sistema de segurança:** a página passou a pedir a senha exibida na tela do MFA.
+- **Incluída a confirmação no próprio MFA** para atualizar, restaurar o backup e copiar o programa.
+
+## MFA 1.0
+
+- **Programa revisado e otimizado**, com menos gravações na memória da placa.
+- **Ajustada a segurança de uso:** a calibração só pode ser alterada com o carro parado.
+
+A versão 1.2 não foi publicada separadamente: o que ela trazia foi incluído na 1.3.

@@ -1,13 +1,13 @@
 MFAG3-AVISO-1
-n=29970579
-r=114
-v=MFA 1.9
-t=1683904
-f=MFA_1.9_29970579.mfa
-h=c5046f0f3bcaaa2515fe35a443a4021a389b1002bf85712c5488626defe0a633
-i=e47d01b7a683923dd9d4f383fb202a28
-m=Chave da esquerda fica gravada; relogio de mesa passa junto com as telas sem ela; so o SET cancela as contagens.
+n=29970591
+r=115
+v=MFA 1.10
+t=1684544
+f=MFA_1.10_29970591.mfa
+h=ae7c29a649ca098a578b93f967be23e06dc909f5a25a303412bd85e2b4ffea77
+i=318625c0cf4667ebad5ac8fe266cd61d
+m=Melhorada a seguranca do acesso: nova senha a cada conexao; Ajustadas as confirmacoes: o SET da chave de seta responde; Corrigida a espera da busca automatica por versao nova
 c=aksudop@gmail.com
 s1=https://raw.githubusercontent.com/MayckHs/mfa-atualizacoes/main/
 s2=
-a=L4C4YZBOTJDFYDKVN2NSNALDIGZSDHLLNMOBFWSLCGCMAZAB7ANBA44FARALUU5N4ZZS26SNGVSWVD6DANOZT54ACLQRJQ5OKUXWG6Q
+a=3V5NF5Q5H4DPHIF6PYURTYNEKPD3HNJWAOJJJVW4343OLPZSGIM7IDRFYBNAGC5IWSNERA3CKLCEG6L4S5M6OWJGAHHOMCPJKVPIDPA
