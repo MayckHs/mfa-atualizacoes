@@ -1,13 +1,13 @@
 MFAG3-AVISO-1
-n=29970185
-r=113
-v=MFA 1.8
-t=1683168
-f=MFA_1.8_29970185.mfa
-h=26a5037462a7cff525ad2e708d03bb17bac05e3bec56306b782af852aeceb3ae
-i=4e06875e5f2048c95d1a6bb6e45518e5
-m=O celular usa a internet da casa pelo MFA, e a tela mostra onde conectar.
+n=29970579
+r=114
+v=MFA 1.9
+t=1683904
+f=MFA_1.9_29970579.mfa
+h=c5046f0f3bcaaa2515fe35a443a4021a389b1002bf85712c5488626defe0a633
+i=e47d01b7a683923dd9d4f383fb202a28
+m=Chave da esquerda fica gravada; relogio de mesa passa junto com as telas sem ela; so o SET cancela as contagens.
 c=aksudop@gmail.com
 s1=https://raw.githubusercontent.com/MayckHs/mfa-atualizacoes/main/
 s2=
-a=OYTO7ZKPLD7NEMJSXMZGVD7AUMYFXHKY66UWPMIT3YOU5A5VUMJ5KIE3NZJEWQPQFWK5WJWCYFUV7V6X6ZXYNP32HG7BIADHSWQFZ4Y
+a=L4C4YZBOTJDFYDKVN2NSNALDIGZSDHLLNMOBFWSLCGCMAZAB7ANBA44FARALUU5N4ZZS26SNGVSWVD6DANOZT54ACLQRJQ5OKUXWG6Q
