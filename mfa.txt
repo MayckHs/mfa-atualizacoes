@@ -1,13 +1,13 @@
 MFAG3-AVISO-1
-n=29970879
-r=120
-v=MFA 2.4
-t=1760800
-f=MFA_2.4_29970879.mfa
-h=2333c7d7a1e63f1d6f5c7adff58ccc03dbf10448d1690a041bd0b4db1c1682df
-i=d668dd0975c8c4be5317314e406e17c9
-m=Ajustado o movimento do rosto nas curvas e freadas;Incluido o ajuste de forca na pagina;Melhorada a troca de carinhas;Glitch refeito;Ajustado o ritmo;Retiradas 4 carinhas
+n=29970888
+r=121
+v=MFA 2.5
+t=1761872
+f=MFA_2.5_29970888.mfa
+h=64194dffd62e658537a06d59962e25c950052920649f9a5379dcfa07c5d51767
+i=de4350e527adc6499c0aa1791d80a0d5
+m=Melhorada a passagem entre as carinhas: uma se transforma na outra, sem corte
 c=aksudop@gmail.com
 s1=https://raw.githubusercontent.com/MayckHs/mfa-atualizacoes/main/
 s2=
-a=UVH6KH44V26UGGUUDGLAUKHLKJ7WHYRF3BXOVTUPXBY6KFQCYTY2OVRTJBN3A56A4CRM2CNCAXS47AJTUZPPSB3BNPUEQ2HOZ3NBV2A
+a=XRDY2YUZ2GQN47FV4HFW6EXXBWV723GXVHXT5VW7H2HCZ57UDXEE3J7W7XJZJQBP7ZUKB7GI5TGF3QRAELTCKLQ3IBOSKX4LNVBS3BQ
