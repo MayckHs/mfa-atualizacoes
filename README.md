@@ -4,6 +4,37 @@ Computador de bordo para VW Gol G3. Aqui ficam as versões publicadas e o que mu
 
 **Como atualizar:** com o carro parado e a meia ignição ligada, conecte o MFA em um Wi-Fi com internet, abra `192.168.9.1/internet`, toque em **Procurar atualização** e confirme no MFA. Não desligue a ignição até ele reiniciar.
 
+## MFA 2.14
+
+- **Melhoradas todas as carinhas refeitas na 2.10:** olhos inteiros, sem corte na borda, contornos mais lisos e movimento por toda a largura do display.
+- **Melhorada a carinha do café:** agora ele abre a boca, bebe, o café escorre pelos cantos e ele termina sorrindo.
+- **Melhorado o farol alto:** a borda da luz ficou mais suave.
+- **Ajustado o relógio de mesa:** ligar a chave de seta fecha o relógio e abre as configurações direto.
+- **Melhorado o Teste Ghost:** a chave do limpador no 2 avança a carinha e no 1 volta para a anterior, que fica repetindo.
+## MFA 2.13
+
+- **7 carinhas novas:** óculos escuros, café, luzes da largada, radar, batimento, come-come e capacete.
+- **Ajustadas para a tela inteira** as carinhas refeitas na 2.10: agora ocupam toda a largura do display.
+- **Melhorada a qualidade das carinhas:** contornos mais lisos e movimento mais contínuo entre os quadros.
+- **Melhorado o pingue-pongue:** a bola sai da tela e volta.
+- **Melhorada a abelha:** dá a volta no rosto e os olhos acompanham.
+- Agora são 83 carinhas.
+## MFA 2.12
+
+- **Melhorado o reinício após a atualização:** o Wi-Fi do MFA liga sozinho por 10 segundos e desliga em seguida.
+
+## MFA 2.11
+
+- **Melhorada a troca de imagem na tela:** ajustada a ordem de envio do rosto para o display, para reduzir o efeito serrilhado nos movimentos rápidos.
+- **Ajustado o contorno das carinhas:** bocas e pontas mais arredondadas.
+## MFA 2.10
+
+- **Refeitas 15 carinhas:** movimentos, formas e tempos redesenhados quadro a quadro, com mais detalhe nos olhos e na boca. São elas: farol alto, brava e colorida, velocímetro, pingue-pongue, soneca, bocejo, língua de fora, beijo, sorrisinho, olhos estreitos, medo, olhando em volta, sorriso, equalizador e a abertura da que chora de rir.
+- **Melhorado o farol alto:** a luz sai dos olhos, acompanha cada movimento e apaga quando ele pisca.
+- **Melhorada a carinha da falha de imagem:** agora começa com um holograma.
+- **Nova carinha:** os olhos viram cápsulas no espaço, com cometas passando.
+- **Ajustado o sorteio das carinhas,** para repetir menos.
+- Agora são 76 carinhas.
 ## MFA 2.9
 
 - **Melhorado o encaixe entre as carinhas:** qualquer uma emenda na outra, passando sempre pelo rosto normal, e a seguinte só começa a se mexer quando o rosto chega.
