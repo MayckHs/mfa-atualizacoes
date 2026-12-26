@@ -4,6 +4,16 @@ Computador de bordo para VW Gol G3. Aqui ficam as versões publicadas e o que mu
 
 **Como atualizar:** com o carro parado e a meia ignição ligada, conecte o MFA em um Wi-Fi com internet, abra `192.168.9.1/internet`, toque em **Procurar atualização** e confirme no MFA. Não desligue a ignição até ele reiniciar.
 
+## MFA 2.9
+
+- **Melhorado o encaixe entre as carinhas:** qualquer uma emenda na outra, passando sempre pelo rosto normal, e a seguinte só começa a se mexer quando o rosto chega.
+- **Corrigido um defeito** em que os olhos apareciam duplicados, tortos ou atrasados em algumas carinhas.
+- **Refeitas 6 carinhas:** diabinho, golpe de espada, brava e colorida, farol alto, abelha (agora dá a volta no rosto) e curva fechada.
+- **Melhorado o efeito de luz:** no farol alto, na polícia e na bola de energia, a luz vem na direção de quem olha.
+- **Ajustadas** a língua de fora, o beijo, a do assobio e as de drift.
+- **Ajustada a carinha do soco no vidro:** só o vidro quebra, sem as listras coloridas, e ficou mais leve.
+- **Ajustado o Teste Ghost:** as carinhas passam no ritmo normal.
+- **Retirada 1 carinha:** agora são 75.
 ## MFA 2.8
 
 - **Melhorado o movimento dos olhos e da boca:** as mudanças de posição e de formato dentro de cada carinha agora são contínuas, sem corte.

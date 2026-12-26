@@ -1,13 +1,13 @@
 MFAG3-AVISO-1
-n=29971022
-r=124
-v=MFA 2.8
-t=1792000
-f=MFA_2.8_29971022.mfa
-h=68b43846cfbbf2330adcd3a7f3addbede072604d328f9472bebd5e952f95b203
-i=a37917c8b837d181ab8a671188c85d44
-m=Olhos e boca sem corte e sem tremer; Piscadas mais calmas; O humor volta aos poucos depois da raiva; Soco quebra so um canto; Menos falas; Retiradas 7 carinhas
+n=29971045
+r=125
+v=MFA 2.9
+t=1792480
+f=MFA_2.9_29971045.mfa
+h=3ec7b140ed39fab02b6b73c8925f1fa23507c8a49c37f73ab5535a637f3edf6c
+i=8839ebf8b197d235910e8be57c460e8e
+m=Todas as carinhas se encaixam; Olhos corrigidos; Refeitas diabinho, espada, farol e abelha; Luz do farol vem na sua direcao; Soco so quebra o vidro; Retirada 1 carinha
 c=aksudop@gmail.com
 s1=https://raw.githubusercontent.com/MayckHs/mfa-atualizacoes/main/
 s2=
-a=AISE7EZQUXXDANXHNMMJDFBAKTLNUSZFMHESKKPCMNQTHS6BO5I7WLZLDYQVW3USU4Z3REIAXJFEVQWUZLYD7UT5RE4PR47FAISP6UI
+a=6IQAGQDQ2LW5SOJWTFDVAY6LILV4M4V6RMYZCSO7NIATGIE6GM3ISYYHDK754ASUQ5P5Q2UFPDW6LCYEZPOGTZQA7DLFURCUH4MRB6Y
