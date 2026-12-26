@@ -1,13 +1,13 @@
 MFAG3-AVISO-1
-n=29971585
-r=130
-v=MFA 2.14
-t=2692432
-f=MFA_2.14_29971585.mfa
-h=0be538f21eb2c6cdd9108364422d3e2fb92fd7c8181eff4ebf274d60905ba270
-i=d9274a8f493410256f6e25dafb26b84b
-m=Carinhas com olhos inteiros na tela larga; Cafe refeito; Chave de seta sai do relogio para o menu; Teste Ghost avanca e volta
+n=29971792
+r=136
+v=MFA 2.20
+t=2664688
+f=MFA_2.20_29971792.mfa
+h=c3d33855f0815971e0cf98ebec985a4ca3b5d5a66482b74f77ab193cffc77464
+i=494364e3c22c7cbe3e08b38d8e63e31c
+m=Carinhas do Ghost mais lisas; Nova cor GHOST na tela principal; Conta-giros do Ghost segue o motor; Avisos do carro com carinha e bipe; 6 carinhas novas; Freada forte refeita
 c=aksudop@gmail.com
 s1=https://raw.githubusercontent.com/MayckHs/mfa-atualizacoes/main/
 s2=
-a=YM3MMXTDZHEHB2W6MW6QH4NTZBQ5Y533HVHLPY6TBT5QLLAKP7MGBNBVUVBABBZDIK2K7NVYTMIX7QI4AHCMTUZBHO4UZLI2SFKEDWY
+a=GEEQR32OK6DYDTWXKG2FBHWUQ7ASC5LVFTW56JTJTUL6R65LQW3YFNWA5P3LEDFB3OKXSDPS7BNBBU6XXLGKXVTEMHPCHS72AXTT2NI

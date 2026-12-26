@@ -4,6 +4,35 @@ Computador de bordo para VW Gol G3. Aqui ficam as versões publicadas e o que mu
 
 **Como atualizar:** com o carro parado e a meia ignição ligada, conecte o MFA em um Wi-Fi com internet, abra `192.168.9.1/internet`, toque em **Procurar atualização** e confirme no MFA. Não desligue a ignição até ele reiniciar.
 
+## MFA 2.20
+
+- **Melhorada a fluidez de todas as carinhas do Ghost:** o MFA agora desenha o próximo quadro enquanto envia o atual para a tela.
+- **Melhorada a cor GHOST:** o Ghost atrás das informações agora se move com até 60 quadros por segundo; antes eram 30.
+
+## MFA 2.19
+
+- **Ajustada a cor GHOST:** quando o Ghost vem para a frente, a hora e a data ficam suaves, e voltam ao normal quando ele vai para trás.
+## MFA 2.18
+
+- **Nova cor GHOST na tela principal:** fundo preto, hora e data coloridas e o Ghost vivo atrás das informações. Com o carro parado ele vem para a frente e assume a tela; ao andar, volta para trás. A velocidade fica vermelha a partir de 60 km/h.
+- **Ajustado o conta-giros do Ghost:** começa a vibrar em 6.000 e o ponteiro segue até 7.000.
+## MFA 2.17
+
+- **Conta-giros do Ghost ligado ao motor:** com o carro parado e o giro acima de 3.000, o rosto se transforma em conta-giros e o ponteiro acompanha o motor. A faixa vermelha começa em 6.000 e, a partir de 6.500, ele mostra o corte de giro.
+- **Avisos do carro pelo Ghost, com carinha e bipe:** velocidade acima da escolhida, 3 horas de viagem, motor frio com giro alto, motor esquentando, reserva, tanque cheio, direção econômica, viagem mais longa e chegada. O tipo de aviso e a velocidade são escolhidos na página do MFA.
+- **6 carinhas novas:** motor frio, fome, tanque cheio, econômico, recorde e chegamos. Agora são 88.
+- **Melhorada a freada forte:** ele bate no vidro, derrete e se recompõe.
+- **Melhorado o Teste Ghost:** virar a chave do limpador depressa pula várias carinhas, e a lista dá a volta.
+## MFA 2.16
+
+- **Melhorado o velocímetro do Ghost:** os olhos viram os riscos do mostrador, o olho direito vira a faixa vermelha do limite de giro e a boca se transforma no ponteiro.
+- **Melhorado o bafo no vidro:** agora termina com uma piscadinha.
+## MFA 2.15
+
+- **Melhorado o velocímetro do Ghost:** mostrador redesenhado, com mais definição, faixa que acende junto com o ponteiro e movimento contínuo.
+- **Melhorada a carinha do bafo no vidro:** o rosto fica firme no lugar e o rodinho limpa em três passadas contínuas.
+- **Melhorada a sensibilidade para frente e para trás:** o Ghost responde mais às freadas e arrancadas.
+- **Removida** a carinha do soco no vidro. Agora são 82 carinhas.
 ## MFA 2.14
 
 - **Melhoradas todas as carinhas refeitas na 2.10:** olhos inteiros, sem corte na borda, contornos mais lisos e movimento por toda a largura do display.
