@@ -4,6 +4,15 @@ Computador de bordo para VW Gol G3. Aqui ficam as versões publicadas e o que mu
 
 **Como atualizar:** com o carro parado e a meia ignição ligada, conecte o MFA em um Wi-Fi com internet, abra `192.168.9.1/internet`, toque em **Procurar atualização** e confirme no MFA. Não desligue a ignição até ele reiniciar.
 
+## MFA 2.4
+
+- **Ajustado o movimento do rosto com o carro:** mais equilíbrio entre os lados e frente/trás. Nas curvas ele se move mais; nas freadas e arrancadas, menos.
+- **Incluído o ajuste de força do movimento:** em `192.168.9.1/funcoes`, com o carro parado, dá para escolher a força para os lados e para frente/trás. A escolha fica gravada.
+- **Melhorada a troca de carinhas:** a transição ficou suave, sem parecer que a tela mudou de uma vez.
+- **Refeita a animação de glitch:** mais linhas em movimento e mais fluida.
+- **Ajustado o ritmo das carinhas:** movimentos mais vivos, principalmente em música, curvas, drift e aceleração.
+- **Retiradas 4 carinhas:** frio, chuva, lanternas na chuva e zonzo.
+
 ## MFA 2.3
 
 - **Ajustado o ritmo das carinhas:** movimentos mais calmos e mais tempo na tela, cerca de 10 segundos para cada uma.
