@@ -1,13 +1,13 @@
 MFAG3-AVISO-1
-n=29970904
-r=122
-v=MFA 2.6
-t=1766096
-f=MFA_2.6_29970904.mfa
-h=70a792d7e7ba38317ccde7669ac4c39f4d4ad4459ed177ba233a3d697b028fc1
-i=e2cb6739455c7e700e81258ae96ba769
-m=O Ghost agora tem humor: muda conforme voce dirige; Um rosto so, que se transforma sem cortes; Carinhas com historia passam uma vez, com final
+n=29970998
+r=123
+v=MFA 2.7
+t=1795792
+f=MFA_2.7_29970998.mfa
+h=769b0211074a969b5615cd019b612ce7dfc008fdd2645c00c306b0207ede99d6
+i=9ef8ee80933daef88929318b30a0b469
+m=Rosto maior, com 10 carinhas refeitas; Brilho sem faixas e animacoes mais leves; O Ghost aprende seu jeito de dirigir; Teste Ghost com contador; Retiradas 29 carinhas
 c=aksudop@gmail.com
 s1=https://raw.githubusercontent.com/MayckHs/mfa-atualizacoes/main/
 s2=
-a=ZTTE6JCMCXIFSOYBWWL6QWXHCNASV5J3LVSUA27AMZTA3YUIROGB5N5MPPIMNG4YPL36WVH6CDMOOXOU644UAHCFAMPX5YXG5LWERVQ
+a=NUKQDLRCC2JLUJ4ND7ORN5CSSM7JAXPOZHRHYY5CHBQKCZX45XAT64DYGZSQ2EACJWW77UQVE6MR5GOPIJCPHAL3QUNRLU7FDS6KKJI

@@ -4,12 +4,24 @@ Computador de bordo para VW Gol G3. Aqui ficam as versões publicadas e o que mu
 
 **Como atualizar:** com o carro parado e a meia ignição ligada, conecte o MFA em um Wi-Fi com internet, abra `192.168.9.1/internet`, toque em **Procurar atualização** e confirme no MFA. Não desligue a ignição até ele reiniciar.
 
+## MFA 2.7
+
+- **Melhorado o rosto do Ghost:** olhos maiores e mais afastados, ocupando melhor a tela larga.
+- **Refeitas 10 carinhas:** velocímetro, sono com bolha, pingue-pongue, farol alto, beijo, bocejo, brava e colorida, olhos apertados, malandro e sem comentários.
+- **Melhorados os brilhos e as luzes:** sem faixas em volta dos olhos. A luz do farol sai dos olhos e apaga quando ele pisca.
+- **Incluída a memória do Ghost:** ele aprende o jeito de dirigir e o humor acompanha. `Restaurar o padrão` apaga o que ele aprendeu.
+- **Incluídas novas carinhas com história:** aparecem de vez em quando, como a do bafo no vidro e a do soco no vidro.
+- **Melhorada a fluidez das animações:** os desenhos mais pesados foram otimizados.
+- **Melhorado o Teste Ghost:** mais rápido, com um contador pequeno no canto da tela.
+- **Retiradas 29 carinhas:** agora são 83.
+
 ## MFA 2.6
 
 - **Incluído o sistema de humor do Ghost:** o rosto reage ao jeito de dirigir. Freadas, curvas seguidas e arrancadas vão deixando ele incomodado, irritado e no limite; dirigindo tranquilo, ele se acalma e volta a sorrir.
 - **Melhorada a transformação das carinhas:** o mesmo rosto muda de uma para a outra, em qualquer ordem, sem apagar a tela. Os enfeites chegam e saem aos poucos.
 - **Ajustadas as reações por velocidade:** 60, 100, 120 e 140 km/h.
 - **Melhoradas as carinhas que contam uma história:** a da bolinha, a do beijo, a do sono e a do "oi" agora têm começo, meio e fim.
+
 ## MFA 2.5
 
 - **Melhorada a passagem entre as carinhas:** uma se transforma na outra, sem corte. Os olhos e a boca achatam até virar três riscos, e a próxima carinha sobe deles. Vale para todas as 111.
