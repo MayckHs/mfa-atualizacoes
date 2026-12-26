@@ -4,6 +4,12 @@ Computador de bordo para VW Gol G3. Aqui ficam as versões publicadas e o que mu
 
 **Como atualizar:** com o carro parado e a meia ignição ligada, conecte o MFA em um Wi-Fi com internet, abra `192.168.9.1/internet`, toque em **Procurar atualização** e confirme no MFA. Não desligue a ignição até ele reiniciar.
 
+## MFA 2.6
+
+- **Incluído o sistema de humor do Ghost:** o rosto reage ao jeito de dirigir. Freadas, curvas seguidas e arrancadas vão deixando ele incomodado, irritado e no limite; dirigindo tranquilo, ele se acalma e volta a sorrir.
+- **Melhorada a transformação das carinhas:** o mesmo rosto muda de uma para a outra, em qualquer ordem, sem apagar a tela. Os enfeites chegam e saem aos poucos.
+- **Ajustadas as reações por velocidade:** 60, 100, 120 e 140 km/h.
+- **Melhoradas as carinhas que contam uma história:** a da bolinha, a do beijo, a do sono e a do "oi" agora têm começo, meio e fim.
 ## MFA 2.5
 
 - **Melhorada a passagem entre as carinhas:** uma se transforma na outra, sem corte. Os olhos e a boca achatam até virar três riscos, e a próxima carinha sobe deles. Vale para todas as 111.
